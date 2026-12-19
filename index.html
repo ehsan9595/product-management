@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>مدیریت فروشگاه</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>داشبورد فروشگاه</h1>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>تعداد محصولات دریافتی</h2>
+            <h1 id="count">0</h1>
+        </section>
+
+        <section>
+            <h2>لیست محصولات</h2>
+            <button id="getBtn">دریافت محصولات</button>
+            <div id="productList"></div>
+        </section>
+
+        <section>
+            <h2>مدیریت محصول</h2>
+
+            <div class="form">
+
+                <input id="name" placeholder="نام محصول">
+                <input id="price" type="number" placeholder="قیمت به دلار">
+                <input id="productId" type="number" placeholder="شناسه محصول">
+                <input id="stock" type="number" placeholder="تعداد موجودی">
+
+                <button id="postBtn">ثبت محصول</button>
+                <button id="putBtn">ویرایش محصول</button>
+                <button id="patchBtn">تغییر موجودی</button>
+                <button id="deleteBtn">حذف محصول</button>
+
+            </div>
+
+            <p id="message"></p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
